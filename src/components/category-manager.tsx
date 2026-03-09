@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { Plus, Trash2 } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import {
@@ -58,10 +58,8 @@ export function CategoryManager() {
 
   return (
     <Sheet>
-      <SheetTrigger>
-        <Button variant="outline" size="sm">
-          Manage Categories
-        </Button>
+      <SheetTrigger className={buttonVariants({ variant: "outline", size: "sm" })}>
+        Manage Categories
       </SheetTrigger>
       <SheetContent>
         <SheetHeader>
